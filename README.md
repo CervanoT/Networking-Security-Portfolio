@@ -28,4 +28,13 @@ Cisco Packet Tracer · Cisco IOS CLI · Nmap · Zenmap · Wireshark · VMware Wo
 
 ## Scope
 
-These are educational simulations and controlled lab experiments, not production network deployments. The documentation is summarized from my own lab work. Original assignment materials, private network information, and credentials are not published here.
+All network configurations, credentials, IP address and accounts used in the following projects belong to simulated or controlled virtual lab environments and are not associated with production systems or personal accounts.
+These are educational simulations and controlled lab experiments, not production network deployments. The documentation is summarized from my own lab work. Original assignment materials are not published here.
+
+## Ethical Use and Disclaimer
+
+This repository is intended for educational, professional portfolio, and legitimate cybersecurity research purposes. All materials must be used responsibly, ethically, and in accordance with applicable laws and regulations.
+
+Malicious use, unauthorized access, exploitation, harassment, or misuse of information contained within this repository is strictly prohibited. Such activities may be reported to the appropriate authorities and may result in legal action where applicable.
+
+The author does not authorize or endorse unlawful use of the materials provided.
